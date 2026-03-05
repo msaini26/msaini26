@@ -3,8 +3,8 @@
 ## About Me 👩🏽‍💻
 ```js
 var mansi = {
-  "interests": ["Human Computer Interaction", "UX Engineering", "Frontend Development", "Product Design", "User Experience Design"],
-  "tools": ["Typescript", "React", "Javascript", "AngularJS", "Python", "Hack", "C/C++", "HTML", "CSS"],
+  "interests": ["Human Computer Interaction", "AI Product Design"],
+  "fav_tools": ["Typescript", "React", "Javascript", "AngularJS", "Python"],
   "status": "exploring something or somewhere new"
 }
 ```
