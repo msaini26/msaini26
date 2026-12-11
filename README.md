@@ -1,10 +1,10 @@
-![Hey there, I'm Mansi 👋 I am a 💻developer💻, 🎆designer🎆, 🚀innovator🚀, and 💡creator💡.](./wide_intro.gif)
+![Hey there, I'm Mansi 👋 I am a 💻builder💻, 🎆designer🎆, 🚀innovator🚀, and 💡creator💡.](./wide_intro.gif)
 
 ## About Me 👩🏽‍💻
 ```js
 var mansi = {
-  "interests": ["Human Computer Interaction", "AI Product Design"],
-  "fav_tools": ["Typescript", "React", "Javascript", "AngularJS", "Python"],
+  "interests": ["Human Robot Interaction", "Human Computer Interaction"],
+  "fav_tools": ["Typescript", "React", "Javascript", "AngularJS", "Python", "ROS2"],
   "status": "exploring something or somewhere new"
 }
 ```
